@@ -1,4 +1,4 @@
-name: Profile graphics
+name: .github/workflows/Profile graphics
 
 on:
   schedule:
